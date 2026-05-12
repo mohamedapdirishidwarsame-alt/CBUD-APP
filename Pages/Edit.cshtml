@@ -1,0 +1,17 @@
+@page
+@model EditModel
+
+<h1>Update User Form</h1>
+<form method="post">
+    <div class="mt-3 card mb-3 p-3">
+        <input type="hidden" asp-for="User.ID"/>
+        <input type="text" placeholder="Enter Name" class="form-control mb-3" asp-for="User.Name" />
+        <input type="text" placeholder="Enter Email" class="form-control mb-3" asp-for="User.Email" />
+        <input type="text" placeholder="Enter Department" class="form-control mb-3" asp-for="User.Department" />
+<input type="int" placeholder="Enter age" class="form-control mb-3" asp-for="User.Age" />
+
+        
+        <button type="submit" class="btn btn-primary w-100">Update</button>
+    </div>
+</form>
+
